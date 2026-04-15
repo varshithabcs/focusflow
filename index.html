@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FocusFlow PRO</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+    <h1>FocusFlow</h1>
+    <p class="subtitle">Discipline Today. Success Tomorrow.</p>
+
+    <div class="glass card">
+        <h2>🕒 Live Time</h2>
+        <div id="clock">00:00:00</div>
+    </div>
+
+    <div class="glass card">
+        <h2>🔥 Motivation</h2>
+        <p id="quote">Push yourself, because no one else will do it for you.</p>
+        <button onclick="newQuote()">New Quote</button>
+    </div>
+
+    <div class="glass card">
+        <h2>⏳ Focus Timer</h2>
+        <div id="timer">25:00</div>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
